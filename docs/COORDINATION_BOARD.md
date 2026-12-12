@@ -10,7 +10,7 @@ A live view of the **lease ledger** (`refs/coord/leases/*`). This file is a
 generated *view*; the ledger is the source of truth. Regenerated on every
 sweep and on every push that touches a lease (`.github/workflows/coordination.yml`).
 
-_As of 2026-12-11T16:54:13Z._
+_As of 2026-12-12T08:36:03Z._
 
 | Area | Holder | State | TTL left |
 |------|--------|-------|----------|
